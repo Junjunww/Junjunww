@@ -4,7 +4,7 @@ I make games I want to play. When a story ends and I still miss the characters, 
 
 我做自己想玩的游戏。遇到舍不得告别的角色，就再给他们写一场戏。
 
-<p align="center"><a href="https://github.com/Junjunww/SuishiHu"><img src="https://raw.githubusercontent.com/Junjunww/SuishiHu/main/game/seasons.webp" width="51%" alt="随时随地胡的四季牌桌"></a> <a href="https://github.com/Junjunww/SuishiHu"><img src="https://raw.githubusercontent.com/Junjunww/SuishiHu/main/game/neon.webp" width="43%" alt="霓虹夜城的四位牌友"></a></p>
+<p align="center"><a href="https://github.com/Junjunww/SuishiHu"><img src="https://raw.githubusercontent.com/Junjunww/SuishiHu/main/game/seasons.webp" width="57%" alt="随时随地胡的四季牌桌"></a> <a href="https://github.com/Junjunww/SuishiHu"><img src="https://raw.githubusercontent.com/Junjunww/SuishiHu/main/game/neon.webp" width="38%" alt="霓虹夜城的四位牌友"></a></p>
 
 ## Games · 游戏
 
